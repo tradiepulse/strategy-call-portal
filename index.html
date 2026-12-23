@@ -663,6 +663,40 @@
 
 
 
+
+  /* ── LEAD PIPELINE MODAL ── */
+  .pl-grid { display:grid; grid-template-columns: 300px 1fr; gap:28px; align-items:start; margin-top:6px; }
+  .pl-cap { font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:10px; color:#4ade80; }
+  .pl-phone { width:280px; margin:0 auto; background:#0b0f19; border:8px solid #1f2937; border-radius:36px; padding:0; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,.5); }
+  .pl-notch { height:22px; background:#1f2937; display:flex; justify-content:center; align-items:flex-end; }
+  .pl-notch i { width:70px; height:8px; background:#0b0f19; border-radius:6px; margin-bottom:4px; }
+  .pl-ph-top { padding:10px 14px; border-bottom:1px solid rgba(255,255,255,.08); display:flex; align-items:center; gap:10px; }
+  .pl-av { width:32px; height:32px; border-radius:50%; background:#16a34a; color:#fff; font-weight:700; font-size:12px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .pl-nm { font-size:13px; font-weight:700; color:#f9fafb; }
+  .pl-st { font-size:10px; color:#9ca3af; }
+  .pl-tag { margin-left:auto; font-size:9px; font-weight:700; padding:3px 8px; border-radius:10px; background:rgba(245,158,11,.15); color:#fbbf24; }
+  .pl-det { padding:10px 14px; font-size:11px; color:#d1d5db; display:grid; grid-template-columns:auto 1fr; gap:4px 10px; border-bottom:1px solid rgba(255,255,255,.08); }
+  .pl-det b { color:#9ca3af; font-weight:600; }
+  .pl-chat { padding:12px 12px 6px; display:flex; flex-direction:column; gap:8px; min-height:210px; }
+  .pl-m { max-width:82%; font-size:11px; line-height:1.4; padding:8px 10px; border-radius:12px; }
+  .pl-m.in { background:#1f2937; color:#e5e7eb; align-self:flex-start; border-bottom-left-radius:3px; }
+  .pl-m.out { background:#16a34a; color:#fff; align-self:flex-end; border-bottom-right-radius:3px; }
+  .pl-time { font-size:9px; color:#6b7280; text-align:center; }
+  .pl-in { margin:8px 12px 12px; padding:9px 12px; border-radius:18px; background:#1f2937; color:#6b7280; font-size:11px; }
+  .pl-desk { display:block; text-decoration:none; background:#0b0f19; border:2px solid #1f2937; border-radius:12px; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,.5); transition: border-color .2s, transform .2s; cursor:pointer; }
+  .pl-desk:hover { border-color:#16a34a; transform:translateY(-2px); }
+  .pl-bar { background:#1f2937; padding:8px 12px; display:flex; align-items:center; gap:6px; }
+  .pl-bar i { width:9px; height:9px; border-radius:50%; background:#4b5563; }
+  .pl-url { margin-left:10px; flex:1; background:#111827; color:#6b7280; font-size:10px; padding:3px 10px; border-radius:6px; font-style:normal; }
+  .pl-board { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:14px; }
+  .pl-col h4 { margin:0 0 8px; font-size:10px; letter-spacing:1px; text-transform:uppercase; color:#9ca3af; display:flex; justify-content:space-between; }
+  .pl-card { background:#111827; border:1px solid rgba(255,255,255,.08); border-left:3px solid var(--k,#16a34a); border-radius:6px; padding:8px 9px; margin-bottom:8px; }
+  .pl-card b { display:block; font-size:11px; color:#f9fafb; }
+  .pl-card span { font-size:10px; color:#9ca3af; }
+  .pl-card em { display:block; font-style:normal; font-size:10px; color:#4ade80; margin-top:3px; font-weight:600; }
+  .pl-open { background:#16a34a; color:#fff; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-align:center; padding:12px; }
+  .pl-note { font-size:10px; color:#6b7280; margin-top:10px; text-align:center; }
+  @media (max-width: 860px) { .pl-grid { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -680,19 +714,19 @@
         <span class="sec-chev">+</span>
       </button>
       <div class="sec-body"><div class="sec-inner">
-        <a class="step c1" href="#" onclick="showSlide('adideas');return false">
+        <a class="step c1" href="#" onclick="showModal('branddocs');return false">
           <span class="step-n">1</span>
-          <span class="step-txt"><span class="step-t">Ads and Creatives</span><span class="step-d">Examples, formats and what we build</span></span>
+          <span class="step-txt"><span class="step-t">Brand</span><span class="step-d">Company profile and brand kit - real client examples</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c2" href="#" onclick="openLink('https://approvals.tradiepulse.org/sales/targeting-map.html');return false">
+        <a class="step c2" href="#" onclick="showSlide('content');return false">
           <span class="step-n">2</span>
-          <span class="step-txt"><span class="step-t">Targeting</span><span class="step-d">Live tool - see exactly who we target</span></span>
+          <span class="step-txt"><span class="step-t">Content</span><span class="step-d">The shoot that powers your ads and profiles</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c3" href="#" onclick="openLink('https://adsmanager.facebook.com/adsmanager/reporting/business_view?act=1345893057155434&ads_manager_write_regions=true&business_id=364803359285803&event_source=AUTO_REDIRECT');return false">
+        <a class="step c3" href="#" onclick="openLink('https://approvals.tradiepulse.org/sales/targeting-map.html');return false">
           <span class="step-n">3</span>
-          <span class="step-txt"><span class="step-t">Meta</span><span class="step-d">Live ad account - campaigns, spend and results</span></span>
+          <span class="step-txt"><span class="step-t">Targeting</span><span class="step-d">Live tool - see exactly who we target</span></span>
           <span class="step-arrow">→</span>
         </a>
       </div></div>
@@ -733,18 +767,13 @@
         <span class="sec-chev">+</span>
       </button>
       <div class="sec-body"><div class="sec-inner">
-        <a class="step c1" href="#" onclick="openLink('https://ai.tradiepulse.com.au/v2/location/yUh1SHK3rPrLKuhijyj1/opportunities');return false">
+        <a class="step c1" href="#" onclick="showModal('pipeline');return false">
           <span class="step-n">1</span>
-          <span class="step-txt"><span class="step-t">CRM &amp; Pipeline</span><span class="step-d">Live CRM - every lead, every stage</span></span>
+          <span class="step-txt"><span class="step-t">Lead Pipeline</span><span class="step-d">Every lead in 1 spot - on your phone and computer</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c2" href="#" onclick="showModal('branddocs');return false">
+        <a class="step c2" href="#" onclick="openLink('examples/pre-heat-sequence.html');return false">
           <span class="step-n">2</span>
-          <span class="step-txt"><span class="step-t">Company Profile &amp; Brand Kit</span><span class="step-d">Real client examples</span></span>
-          <span class="step-arrow">→</span>
-        </a>
-        <a class="step c3" href="#" onclick="openLink('https://claude.ai/artifact/GBs5pbWdYfbdWh7Km46ks2');return false">
-          <span class="step-n">3</span>
           <span class="step-txt"><span class="step-t">Pre Heat Sequence</span><span class="step-d">Warm leads up before the first call</span></span>
           <span class="step-arrow">→</span>
         </a>
@@ -790,6 +819,43 @@
         </div>
         <div class="modal-link-arrow">→</div>
       </a>
+    </div>
+  </div>
+</div>
+
+<!-- Lead Pipeline Modal -->
+<div class="modal-overlay" id="modal-pipeline" onclick="closeModal('pipeline')">
+  <div class="modal-box" onclick="event.stopPropagation()" style="max-width:1000px;width:96vw;max-height:92vh;overflow-y:auto">
+    <button class="modal-close" onclick="closeModal('pipeline')">×</button>
+    <div class="modal-eyebrow">Lead Pipeline</div>
+    <div class="modal-title">EVERY LEAD IN 1 SPOT</div>
+    <div class="modal-sub">Same pipeline on your phone and your computer. Every lead, their details and the whole conversation.</div>
+    <div class="pl-grid">
+      <div>
+        <div class="pl-cap">On your phone</div>
+        <div class="pl-phone">
+          <div class="pl-notch"><i></i></div>
+          <div class="pl-ph-top"><div class="pl-av">MT</div><div><div class="pl-nm">Mark T.</div><div class="pl-st">New lead · Meta ad</div></div><div class="pl-tag">NEW</div></div>
+          <div class="pl-det"><b>Job</b><span>Deck + pergola</span><b>Budget</b><span>$10k - $25k</span><b>Suburb</b><span>Castle Hill</span><b>Timeline</b><span>1-3 months</span></div>
+          <div class="pl-chat">
+            <div class="pl-time">Today 9:02am</div>
+            <div class="pl-m in">Hi, keen for a quote on a deck and pergola</div>
+            <div class="pl-m out">Thanks Mark! Got your details. Does Thursday 4pm suit for a quick call?</div>
+            <div class="pl-m in">Thursday works</div>
+            <div class="pl-m out">Booked. Talk then</div>
+          </div>
+          <div class="pl-in">Type a message...</div>
+        </div>
+      </div>
+      <div>
+        <div class="pl-cap">On your computer — click to walk through the live CRM</div>
+        <a class="pl-desk" href="https://ai.tradiepulse.com.au/v2/location/yUh1SHK3rPrLKuhijyj1/opportunities" target="_blank">
+          <div class="pl-bar"><i></i><i></i><i></i><span class="pl-url">Sales Pipeline</span></div>
+          <div class="pl-board"><div class="pl-col"><h4>New Lead<span>2</span></h4><div class="pl-card" style="--k:#60a5fa"><b>Mark T.</b><span>Deck + pergola</span><em>$18k budget</em></div><div class="pl-card" style="--k:#60a5fa"><b>Sarah L.</b><span>Bathroom reno</span><em>$25k budget</em></div></div><div class="pl-col"><h4>Contacted<span>2</span></h4><div class="pl-card" style="--k:#fbbf24"><b>Dave R.</b><span>Driveway</span><em>Call booked Thu</em></div><div class="pl-card" style="--k:#fbbf24"><b>Priya N.</b><span>Extension</span><em>Site visit Fri</em></div></div><div class="pl-col"><h4>Quote Sent<span>1</span></h4><div class="pl-card" style="--k:#a78bfa"><b>Jess W.</b><span>Full re-roof</span><em>$14,200</em></div></div><div class="pl-col"><h4>Won<span>1</span></h4><div class="pl-card" style="--k:#16a34a"><b>Tom B.</b><span>Deck</span><em>$22,500 · deposit paid</em></div></div></div>
+          <div class="pl-open">Open the live CRM →</div>
+        </a>
+        <div class="pl-note">Sample leads shown for illustration</div>
+      </div>
     </div>
   </div>
 </div>

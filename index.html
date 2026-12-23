@@ -664,39 +664,90 @@
 
 
 
-  /* ── LEAD PIPELINE MODAL ── */
-  .pl-grid { display:grid; grid-template-columns: 300px 1fr; gap:28px; align-items:start; margin-top:6px; }
-  .pl-cap { font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:10px; color:#4ade80; }
-  .pl-phone { width:280px; margin:0 auto; background:#0b0f19; border:8px solid #1f2937; border-radius:36px; padding:0; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,.5); }
-  .pl-notch { height:22px; background:#1f2937; display:flex; justify-content:center; align-items:flex-end; }
-  .pl-notch i { width:70px; height:8px; background:#0b0f19; border-radius:6px; margin-bottom:4px; }
-  .pl-ph-top { padding:10px 14px; border-bottom:1px solid rgba(255,255,255,.08); display:flex; align-items:center; gap:10px; }
-  .pl-av { width:32px; height:32px; border-radius:50%; background:#16a34a; color:#fff; font-weight:700; font-size:12px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-  .pl-nm { font-size:13px; font-weight:700; color:#f9fafb; }
-  .pl-st { font-size:10px; color:#9ca3af; }
-  .pl-tag { margin-left:auto; font-size:9px; font-weight:700; padding:3px 8px; border-radius:10px; background:rgba(245,158,11,.15); color:#fbbf24; }
-  .pl-det { padding:10px 14px; font-size:11px; color:#d1d5db; display:grid; grid-template-columns:auto 1fr; gap:4px 10px; border-bottom:1px solid rgba(255,255,255,.08); }
-  .pl-det b { color:#9ca3af; font-weight:600; }
-  .pl-chat { padding:12px 12px 6px; display:flex; flex-direction:column; gap:8px; min-height:210px; }
-  .pl-m { max-width:82%; font-size:11px; line-height:1.4; padding:8px 10px; border-radius:12px; }
-  .pl-m.in { background:#1f2937; color:#e5e7eb; align-self:flex-start; border-bottom-left-radius:3px; }
-  .pl-m.out { background:#16a34a; color:#fff; align-self:flex-end; border-bottom-right-radius:3px; }
-  .pl-time { font-size:9px; color:#6b7280; text-align:center; }
-  .pl-in { margin:8px 12px 12px; padding:9px 12px; border-radius:18px; background:#1f2937; color:#6b7280; font-size:11px; }
-  .pl-desk { display:block; text-decoration:none; background:#0b0f19; border:2px solid #1f2937; border-radius:12px; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,.5); transition: border-color .2s, transform .2s; cursor:pointer; }
-  .pl-desk:hover { border-color:#16a34a; transform:translateY(-2px); }
-  .pl-bar { background:#1f2937; padding:8px 12px; display:flex; align-items:center; gap:6px; }
-  .pl-bar i { width:9px; height:9px; border-radius:50%; background:#4b5563; }
-  .pl-url { margin-left:10px; flex:1; background:#111827; color:#6b7280; font-size:10px; padding:3px 10px; border-radius:6px; font-style:normal; }
-  .pl-board { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:14px; }
-  .pl-col h4 { margin:0 0 8px; font-size:10px; letter-spacing:1px; text-transform:uppercase; color:#9ca3af; display:flex; justify-content:space-between; }
-  .pl-card { background:#111827; border:1px solid rgba(255,255,255,.08); border-left:3px solid var(--k,#16a34a); border-radius:6px; padding:8px 9px; margin-bottom:8px; }
-  .pl-card b { display:block; font-size:11px; color:#f9fafb; }
-  .pl-card span { font-size:10px; color:#9ca3af; }
-  .pl-card em { display:block; font-style:normal; font-size:10px; color:#4ade80; margin-top:3px; font-weight:600; }
-  .pl-open { background:#16a34a; color:#fff; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-align:center; padding:12px; }
-  .pl-note { font-size:10px; color:#6b7280; margin-top:10px; text-align:center; }
-  @media (max-width: 860px) { .pl-grid { grid-template-columns:1fr; } }
+    /* ── LEAD PIPELINE (GHL-style) ── */
+  .gx-tabs { display:flex; gap:8px; margin:6px 0 16px; }
+  .gx-tab { padding:9px 18px; border-radius:20px; border:1px solid var(--dark4,#374151); background:transparent; color:#9ca3af; font-family:'Inter Tight',sans-serif; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; cursor:pointer; }
+  .gx-tab.on { background:#16a34a; border-color:#16a34a; color:#fff; }
+  .gx-pane { display:none; } .gx-pane.on { display:block; }
+  .gx-phones { display:flex; gap:28px; justify-content:center; flex-wrap:wrap; }
+  .gx-pcap { text-align:center; font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#4ade80; margin-bottom:10px; }
+  .gx-phone { width:268px; height:560px; background:#ebf2f5; border:8px solid #111827; border-radius:38px; overflow:hidden; position:relative; box-shadow:0 14px 44px rgba(0,0,0,.55); font-family:'Inter Tight',sans-serif; color:#0f172a; display:flex; flex-direction:column; }
+  .gx-sb { height:30px; padding:8px 18px 0; display:flex; justify-content:space-between; font-size:11px; font-weight:700; flex-shrink:0; }
+  .gx-scr { flex:1; overflow-y:auto; position:relative; scrollbar-width:none; }
+  .gx-scr::-webkit-scrollbar { display:none; }
+  .gx-hi { height:16px; flex-shrink:0; display:flex; justify-content:center; align-items:center; background:#ebf2f5; }
+  .gx-hi i { width:90px; height:4px; background:#111827; border-radius:3px; }
+  .gx-h1 { font-size:16px; font-weight:700; padding:6px 14px 2px; display:flex; align-items:center; gap:8px; }
+  .gx-h1 small { display:block; font-weight:400; font-size:10px; color:#64748b; }
+  .gx-search { margin:8px 12px; background:#fff; border:1px solid #d5dde3; border-radius:8px; padding:8px 10px; font-size:11px; color:#64748b; }
+  .gx-chips { display:flex; gap:6px; padding:0 12px 8px; overflow:hidden; }
+  .gx-chip { border:1px solid #0b6b58; color:#0b6b58; border-radius:14px; padding:4px 9px; font-size:10px; font-weight:600; white-space:nowrap; background:transparent; }
+  .gx-chip.g { background:#dbe4ea; border-color:transparent; color:#475569; }
+  .gx-chip.on { background:#cde8df; border-color:transparent; color:#0b6b58; }
+  .gx-col { margin:0 10px; background:#e1e6ec; border-radius:10px; border-top:4px solid var(--c,#0b6b58); padding:10px 8px 8px; min-height:340px; }
+  .gx-colh { display:flex; align-items:center; justify-content:space-between; padding:0 2px 2px; }
+  .gx-colh b { font-size:14px; }
+  .gx-arr { border:none; background:#fff; width:26px; height:26px; border-radius:6px; color:#0b6b58; font-weight:700; cursor:pointer; font-size:13px; }
+  .gx-sum { display:flex; justify-content:space-between; font-size:10px; color:#64748b; padding:2px 2px 8px; }
+  .gx-lead { background:#fff; border-radius:9px; padding:9px 10px; margin-bottom:8px; box-shadow:0 1px 2px rgba(0,0,0,.06); }
+  .gx-lt { display:flex; justify-content:space-between; gap:6px; font-size:11px; font-weight:700; }
+  .gx-lt span { font-weight:500; color:#475569; white-space:nowrap; }
+  .gx-kv { display:flex; justify-content:space-between; font-size:10px; color:#64748b; margin-top:5px; }
+  .gx-kv b { color:#0f172a; font-weight:600; }
+  .gx-act { display:flex; justify-content:space-between; align-items:center; margin-top:8px; font-size:15px; }
+  .gx-mv { background:#0b6b58; color:#fff; border:none; border-radius:6px; width:30px; height:26px; cursor:pointer; font-size:13px; }
+  .gx-empty { text-align:center; color:#94a3b8; font-size:11px; padding:30px 0; }
+  .gx-fab { position:absolute; right:12px; bottom:12px; background:#0b6b58; color:#fff; width:36px; height:36px; border-radius:9px; display:flex; align-items:center; justify-content:center; font-size:20px; box-shadow:0 4px 10px rgba(0,0,0,.25); }
+  .gx-sheet { position:absolute; left:0; right:0; bottom:0; background:#fff; border-radius:16px 16px 0 0; padding:14px 14px 18px; box-shadow:0 -8px 24px rgba(0,0,0,.25); transform:translateY(110%); transition:transform .25s; z-index:5; }
+  .gx-sheet.on { transform:none; }
+  .gx-sheet h5 { margin:0 0 8px; font-size:12px; }
+  .gx-sopt { display:flex; align-items:center; gap:8px; width:100%; text-align:left; border:1px solid #e2e8f0; background:#fff; border-radius:8px; padding:9px 10px; margin-bottom:6px; font-size:12px; font-weight:600; cursor:pointer; font-family:inherit; color:#0f172a; }
+  .gx-sopt i { width:9px; height:9px; border-radius:50%; background:var(--c); flex-shrink:0; }
+  .gx-sopt.cur { background:#e7f3ef; border-color:#0b6b58; }
+  .gx-toast { position:absolute; left:50%; bottom:64px; transform:translateX(-50%); background:#0f172a; color:#fff; font-size:10px; padding:6px 12px; border-radius:14px; opacity:0; transition:opacity .2s; pointer-events:none; white-space:nowrap; z-index:6; }
+  .gx-toast.on { opacity:1; }
+  .gx-conv { display:flex; gap:9px; background:#fff; border-radius:9px; padding:9px 10px; margin:0 8px 6px; cursor:pointer; }
+  .gx-av { width:34px; height:34px; border-radius:50%; background:#dde3e8; color:#475569; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .gx-cb { flex:1; min-width:0; }
+  .gx-cn { display:flex; justify-content:space-between; font-size:11px; font-weight:700; }
+  .gx-cn span { font-weight:500; color:#0b6b58; font-size:9px; }
+  .gx-cm { font-size:10px; color:#64748b; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .gx-ca { display:flex; justify-content:space-between; font-size:9px; color:#64748b; margin-top:1px; }
+  .gx-un { background:#0b6b58; color:#fff; border-radius:9px; min-width:16px; height:16px; font-size:9px; display:flex; align-items:center; justify-content:center; font-weight:700; }
+  .gx-nav { height:46px; background:#ebf2f5; border-top:1px solid #d5dde3; display:flex; justify-content:space-around; align-items:center; font-size:8px; color:#475569; flex-shrink:0; }
+  .gx-nav div { text-align:center; } .gx-nav div b { display:block; font-size:15px; font-weight:400; }
+  .gx-nav .on { color:#0b6b58; font-weight:700; }
+  .gx-thh { display:flex; align-items:center; gap:8px; padding:6px 10px 8px; background:#fff; border-bottom:1px solid #e2e8f0; }
+  .gx-stg { margin-left:auto; border:1px solid #0b6b58; color:#0b6b58; background:#e7f3ef; border-radius:12px; padding:3px 8px; font-size:9px; font-weight:700; cursor:pointer; white-space:nowrap; font-family:inherit; }
+  .gx-msgs { padding:10px; display:flex; flex-direction:column; gap:6px; }
+  .gx-m { max-width:82%; font-size:10.5px; line-height:1.4; padding:7px 9px; border-radius:12px; }
+  .gx-m.in { background:#fff; align-self:flex-start; border-bottom-left-radius:3px; }
+  .gx-m.out { background:#0b6b58; color:#fff; align-self:flex-end; border-bottom-right-radius:3px; }
+  .gx-inp { margin:6px 10px 8px; display:flex; gap:6px; flex-shrink:0; }
+  .gx-inp div { flex:1; background:#fff; border:1px solid #d5dde3; border-radius:16px; padding:7px 11px; font-size:10px; color:#94a3b8; }
+  .gx-inp button { background:#0b6b58; border:none; color:#fff; border-radius:50%; width:30px; height:30px; cursor:pointer; }
+  /* desktop */
+  .gx-desk { background:#f1f5f9; border:2px solid #1f2937; border-radius:12px; overflow:hidden; display:flex; height:520px; box-shadow:0 14px 44px rgba(0,0,0,.55); font-family:'Inter Tight',sans-serif; color:#0f172a; }
+  .gx-side { width:52px; background:#0b3d33; display:flex; flex-direction:column; align-items:center; gap:14px; padding-top:14px; color:#9fd1c3; font-size:15px; flex-shrink:0; }
+  .gx-side .lg { width:28px; height:28px; border-radius:7px; background:#16a34a; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:12px; margin-bottom:6px; }
+  .gx-side .on { color:#fff; background:rgba(255,255,255,.14); border-radius:7px; padding:3px 6px; }
+  .gx-main { flex:1; display:flex; flex-direction:column; min-width:0; }
+  .gx-top { background:#fff; padding:12px 16px 0; border-bottom:1px solid #e2e8f0; }
+  .gx-top h3 { margin:0 0 8px; font-size:17px; }
+  .gx-tb { display:flex; gap:20px; font-size:12px; font-weight:600; color:#64748b; }
+  .gx-tb span { padding-bottom:8px; } .gx-tb .on { color:#0b6b58; border-bottom:2px solid #0b6b58; }
+  .gx-bar { display:flex; gap:8px; padding:10px 16px; align-items:center; }
+  .gx-bar .gx-chip { font-size:11px; padding:5px 11px; }
+  .gx-bar .gx-search { margin:0 0 0 auto; width:200px; }
+  .gx-board { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; padding:0 14px 14px; flex:1; overflow:hidden; }
+  .gx-dc { background:#e5eaf0; border-top:4px solid var(--c); border-radius:8px; padding:8px; overflow-y:auto; scrollbar-width:none; }
+  .gx-dc.over { outline:2px dashed #0b6b58; background:#d7e9e3; }
+  .gx-dc h4 { margin:0; font-size:12px; } .gx-dc .gx-sum { padding-bottom:8px; }
+  .gx-dl { background:#fff; border-radius:7px; padding:8px 9px; margin-bottom:7px; box-shadow:0 1px 2px rgba(0,0,0,.08); cursor:grab; }
+  .gx-dl:active { cursor:grabbing; }
+  .gx-dl.drag { opacity:.4; }
+  .gx-hint { font-size:11px; color:#9ca3af; text-align:center; margin-top:10px; }
+  .gx-live { display:block; margin:12px auto 0; width:max-content; background:#16a34a; color:#fff; text-decoration:none; font-weight:700; font-size:12px; letter-spacing:1px; text-transform:uppercase; padding:12px 26px; border-radius:8px; }
 </style>
 </head>
 <body>
@@ -704,7 +755,7 @@
 <!-- ══════════ HOME ══════════ -->
 <div id="home">
 
-  <div class="hm-title">WHAT WE BUILD FOR<br/><span>YOUR BUSINESS</span></div>
+  <div class="hm-title">THE<br/><span>NAIL IT SYSTEM</span></div>
 
   <div class="stack">
     <div class="sec" id="sec-attract">
@@ -719,9 +770,9 @@
           <span class="step-txt"><span class="step-t">Brand</span><span class="step-d">Company profile and brand kit - real client examples</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c2" href="#" onclick="showModal('contentmenu');return false">
+        <a class="step c2" href="#" onclick="showSlide('adideas');return false">
           <span class="step-n">2</span>
-          <span class="step-txt"><span class="step-t">Content</span><span class="step-d">The shoot, plus the ads built from it</span></span>
+          <span class="step-txt"><span class="step-t">Ad Creatives</span><span class="step-d">Ad styles, formats and real client examples</span></span>
           <span class="step-arrow">→</span>
         </a>
         <a class="step c3" href="#" onclick="openLink('https://approvals.tradiepulse.org/sales/targeting-map.html');return false">
@@ -738,17 +789,17 @@
         <span class="sec-chev">+</span>
       </button>
       <div class="sec-body"><div class="sec-inner">
-        <a class="step c1" href="#" onclick="openGate('g1');return false">
+        <a class="step c1" href="#" onclick="openEmbed('examples/3-gate-method.html#g1','The 3-Gate Method');return false">
           <span class="step-n">1</span>
           <span class="step-txt"><span class="step-t">Gate 1 - The Form</span><span class="step-d">Filters out wrong area, no budget, just browsing</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c2" href="#" onclick="openGate('g2');return false">
+        <a class="step c2" href="#" onclick="openEmbed('examples/3-gate-method.html#g2','The 3-Gate Method');return false">
           <span class="step-n">2</span>
           <span class="step-txt"><span class="step-t">Gate 2 - The Landing Page</span><span class="step-d">Filters out price shoppers and wrong jobs</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c3" href="#" onclick="openGate('g3');return false">
+        <a class="step c3" href="#" onclick="openEmbed('examples/3-gate-method.html#g3','The 3-Gate Method');return false">
           <span class="step-n">3</span>
           <span class="step-txt"><span class="step-t">Gate 3 - The Booking</span><span class="step-d">Only serious buyers lock in a time</span></span>
           <span class="step-arrow">→</span>
@@ -762,14 +813,14 @@
         <span class="sec-chev">+</span>
       </button>
       <div class="sec-body"><div class="sec-inner">
-        <a class="step c1" href="#" onclick="showModal('pipeline');return false">
+        <a class="step c1" href="#" onclick="openEmbed('examples/pre-heat-sequence.html','Pre Heat Sequence');return false">
           <span class="step-n">1</span>
-          <span class="step-txt"><span class="step-t">Lead Pipeline</span><span class="step-d">Every lead in 1 spot - on your phone and computer</span></span>
+          <span class="step-txt"><span class="step-t">Pre Heat Sequence</span><span class="step-d">Warm leads up before the first call</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c2" href="#" onclick="openLink('examples/pre-heat-sequence.html');return false">
+        <a class="step c2" href="#" onclick="openPipeline();return false">
           <span class="step-n">2</span>
-          <span class="step-txt"><span class="step-t">Pre Heat Sequence</span><span class="step-d">Warm leads up before the first call</span></span>
+          <span class="step-txt"><span class="step-t">Lead Pipeline</span><span class="step-d">Every lead in 1 spot - on your phone and computer</span></span>
           <span class="step-arrow">→</span>
         </a>
       </div></div>
@@ -818,71 +869,38 @@
   </div>
 </div>
 
-<!-- 3-Gate Modal -->
-<div class="modal-overlay" id="modal-gate" onclick="closeGate()">
-  <button class="modal-close" onclick="closeGate()" style="position:fixed;top:10px;right:14px;z-index:3">×</button>
-  <div id="gate-wrap" onclick="event.stopPropagation()" style="position:relative;overflow:hidden;border-radius:12px;background:#0a1220">
-    <iframe id="gate-frame" src="about:blank" style="width:1920px;height:1080px;border:none;background:#0a1220;transform-origin:0 0;position:absolute;top:0;left:0"></iframe>
+<!-- Full-screen embed viewer (3-Gate, Pre Heat) -->
+<div class="modal-overlay" id="modal-embed" style="background:#0a1220;backdrop-filter:none;align-items:stretch;justify-content:flex-start;flex-direction:column;padding:0">
+  <div style="height:48px;flex-shrink:0;display:flex;align-items:center;gap:14px;padding:0 14px;background:#0a1220;border-bottom:1px solid rgba(255,255,255,0.08)">
+    <button class="sys-back" style="display:block;position:static" onclick="closeEmbed()">← Home</button>
+    <span id="embed-title" style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#6b7280"></span>
   </div>
-</div>
-<!-- Content Menu Modal -->
-<div class="modal-overlay" id="modal-contentmenu" onclick="closeModal('contentmenu')">
-  <div class="modal-box" onclick="event.stopPropagation()">
-    <button class="modal-close" onclick="closeModal('contentmenu')">×</button>
-    <div class="modal-eyebrow">Content</div>
-    <div class="modal-title">SHOOT + ADS</div>
-    <div class="modal-sub">The content we capture, and the ads we build from it.</div>
-    <div class="modal-links">
-      <a class="modal-link-btn" href="#" onclick="showSlide('content');return false">
-        <div class="modal-link-text">
-          <div class="modal-link-name">Content Shoot</div>
-          <div class="modal-link-desc">What we capture on the day and how it gets used</div>
-        </div>
-        <div class="modal-link-arrow">→</div>
-      </a>
-      <a class="modal-link-btn" href="#" onclick="showSlide('adideas');return false">
-        <div class="modal-link-text">
-          <div class="modal-link-name">Ad Creatives</div>
-          <div class="modal-link-desc">Ad styles, formats and real client examples</div>
-        </div>
-        <div class="modal-link-arrow">→</div>
-      </a>
-    </div>
+  <div id="embed-stage" style="flex:1;position:relative;overflow:hidden">
+    <iframe id="embed-frame" src="about:blank" style="width:1920px;height:1080px;border:none;background:#0a1220;transform-origin:0 0;position:absolute;top:0;left:0"></iframe>
   </div>
 </div>
 <!-- Lead Pipeline Modal -->
 <div class="modal-overlay" id="modal-pipeline" onclick="closeModal('pipeline')">
-  <div class="modal-box" onclick="event.stopPropagation()" style="max-width:1000px;width:96vw;max-height:92vh;overflow-y:auto">
+  <div class="modal-box" onclick="event.stopPropagation()" style="max-width:1080px;width:96vw;max-height:94vh;overflow-y:auto">
     <button class="modal-close" onclick="closeModal('pipeline')">×</button>
     <div class="modal-eyebrow">Lead Pipeline</div>
     <div class="modal-title">EVERY LEAD IN 1 SPOT</div>
-    <div class="modal-sub">Same pipeline on your phone and your computer. Every lead, their details and the whole conversation.</div>
-    <div class="pl-grid">
-      <div>
-        <div class="pl-cap">On your phone</div>
-        <div class="pl-phone">
-          <div class="pl-notch"><i></i></div>
-          <div class="pl-ph-top"><div class="pl-av">MT</div><div><div class="pl-nm">Mark T.</div><div class="pl-st">New lead · Meta ad</div></div><div class="pl-tag">NEW</div></div>
-          <div class="pl-det"><b>Job</b><span>Deck + pergola</span><b>Budget</b><span>$10k - $25k</span><b>Suburb</b><span>Castle Hill</span><b>Timeline</b><span>1-3 months</span></div>
-          <div class="pl-chat">
-            <div class="pl-time">Today 9:02am</div>
-            <div class="pl-m in">Hi, keen for a quote on a deck and pergola</div>
-            <div class="pl-m out">Thanks Mark! Got your details. Does Thursday 4pm suit for a quick call?</div>
-            <div class="pl-m in">Thursday works</div>
-            <div class="pl-m out">Booked. Talk then</div>
-          </div>
-          <div class="pl-in">Type a message...</div>
-        </div>
+    <div class="modal-sub">Try it. Move a lead to a new stage on the phone or the computer and it updates everywhere.</div>
+    <div class="gx-tabs">
+      <button class="gx-tab on" id="gx-t-phone" onclick="gxTab('phone')">On your phone</button>
+      <button class="gx-tab" id="gx-t-desk" onclick="gxTab('desk')">On your computer</button>
+    </div>
+    <div class="gx-pane on" id="gx-p-phone">
+      <div class="gx-phones">
+        <div><div class="gx-pcap">1 · Pipeline</div><div class="gx-phone" id="gx-ph-pipe"></div></div>
+        <div><div class="gx-pcap">2 · Conversations</div><div class="gx-phone" id="gx-ph-conv"></div></div>
       </div>
-      <div>
-        <div class="pl-cap">On your computer — click to walk through the live CRM</div>
-        <a class="pl-desk" href="https://ai.tradiepulse.com.au/v2/location/yUh1SHK3rPrLKuhijyj1/opportunities" target="_blank">
-          <div class="pl-bar"><i></i><i></i><i></i><span class="pl-url">Sales Pipeline</span></div>
-          <div class="pl-board"><div class="pl-col"><h4>New Lead<span>2</span></h4><div class="pl-card" style="--k:#60a5fa"><b>Mark T.</b><span>Deck + pergola</span><em>$18k budget</em></div><div class="pl-card" style="--k:#60a5fa"><b>Sarah L.</b><span>Bathroom reno</span><em>$25k budget</em></div></div><div class="pl-col"><h4>Contacted<span>2</span></h4><div class="pl-card" style="--k:#fbbf24"><b>Dave R.</b><span>Driveway</span><em>Call booked Thu</em></div><div class="pl-card" style="--k:#fbbf24"><b>Priya N.</b><span>Extension</span><em>Site visit Fri</em></div></div><div class="pl-col"><h4>Quote Sent<span>1</span></h4><div class="pl-card" style="--k:#a78bfa"><b>Jess W.</b><span>Full re-roof</span><em>$14,200</em></div></div><div class="pl-col"><h4>Won<span>1</span></h4><div class="pl-card" style="--k:#16a34a"><b>Tom B.</b><span>Deck</span><em>$22,500 · deposit paid</em></div></div></div>
-          <div class="pl-open">Open the live CRM →</div>
-        </a>
-        <div class="pl-note">Sample leads shown for illustration</div>
-      </div>
+      <div class="gx-hint">Pipeline: tap the green arrows button to move a lead. Conversations: open a chat and tap the stage tag.</div>
+    </div>
+    <div class="gx-pane" id="gx-p-desk">
+      <div class="gx-desk" id="gx-desk"></div>
+      <div class="gx-hint">Drag a lead card to another stage.</div>
+      <a class="gx-live" href="https://ai.tradiepulse.com.au/v2/location/yUh1SHK3rPrLKuhijyj1/opportunities" target="_blank">Open the live CRM →</a>
     </div>
   </div>
 </div>
@@ -1143,25 +1161,117 @@ function toggleSec(key) {
   if (!open) el.classList.add('open');
 }
 
-function fitGate() {
-  const k = Math.min((window.innerWidth - 24) / 1920, (window.innerHeight - 60) / 1080);
-  const w = document.getElementById('gate-wrap');
-  w.style.width = (1920 * k) + 'px';
-  w.style.height = (1080 * k) + 'px';
-  document.getElementById('gate-frame').style.transform = 'scale(' + k + ')';
+function fitEmbed() {
+  const st = document.getElementById('embed-stage');
+  const k = Math.min(st.clientWidth / 1920, st.clientHeight / 1080);
+  const f = document.getElementById('embed-frame');
+  f.style.transform = 'scale(' + k + ')';
+  f.style.left = ((st.clientWidth - 1920 * k) / 2) + 'px';
+  f.style.top = ((st.clientHeight - 1080 * k) / 2) + 'px';
 }
-window.addEventListener('resize', fitGate);
+window.addEventListener('resize', fitEmbed);
 
-function openGate(g) {
-  fitGate();
-  document.getElementById('gate-frame').src = 'examples/3-gate-method.html#' + g;
-  showModal('gate');
+function openEmbed(url, title) {
+  document.getElementById('embed-title').textContent = title || '';
+  showModal('embed');
+  fitEmbed();
+  document.getElementById('embed-frame').src = url;
 }
 
-function closeGate() {
-  closeModal('gate');
-  document.getElementById('gate-frame').src = 'about:blank';
+function closeEmbed() {
+  closeModal('embed');
+  document.getElementById('embed-frame').src = 'about:blank';
 }
+
+/* ═════════ Lead pipeline demo (sample data) ═════════ */
+const GX_STAGES = [
+  { n: 'Lead Landed', c: '#0b6b58' }, { n: 'Contacted', c: '#2563eb' }, { n: 'Call Booked', c: '#d97706' },
+  { n: 'Quote Sent', c: '#7c3aed' }, { n: 'Won', c: '#16a34a' }
+];
+const gxMk = (id, name, job, src, val, stage, unread, time, extra) => ({
+  id, name, job, src, val, stage, unread, time,
+  msgs: [{ f: 'in', t: 'Hi, keen for a quote on ' + job.toLowerCase() }, { f: 'out', t: 'Thanks ' + name.split(' ')[0] + '! Got your details. Can we book a quick call?' }].concat(extra || [])
+});
+let GX = [
+  gxMk(1, 'Mark Thompson', 'Deck & pergola', 'Meta lead form', 18000, 0, 1, '12:03 PM', [{ f: 'in', t: 'Yes thursday arvo works' }]),
+  gxMk(2, 'Sarah Lee', 'Bathroom reno', 'Meta lead form', 25000, 0, 1, '11:35 AM'),
+  gxMk(3, 'Dave Russo', 'Driveway & slab', 'Landing page', 12000, 1, 2, '11:24 AM', [{ f: 'in', t: 'Can you do Friday morning?' }]),
+  gxMk(4, 'Priya Nair', 'Home extension', 'Meta lead form', 60000, 1, 0, '10:17 AM'),
+  gxMk(5, 'Ben Cook', 'Fencing', 'Landing page', 9000, 1, 3, '9:08 AM', [{ f: 'in', t: 'Hi, any update on the quote?' }]),
+  gxMk(6, 'Jess Walker', 'Full re-roof', 'Landing page', 14200, 2, 0, 'Yesterday'),
+  gxMk(7, 'Tom Barrett', 'Alfresco area', 'Meta lead form', 22500, 3, 0, 'Yesterday', [{ f: 'out', t: 'Quote sent through, shout out with any questions' }]),
+  gxMk(8, 'Chris Ward', 'Kitchen reno', 'Meta lead form', 38000, 4, 0, 'Mon', [{ f: 'in', t: 'All good, deposit paid' }])
+];
+let gxStage = 0, gxMoving = null, gxMovingC = null, gxToast = '';
+const gxFmt = v => 'AU$' + v.toLocaleString('en-AU') + '.00';
+const gxIn = n => n.split(' ').map(x => x[0]).join('');
+const gxAt = s => GX.filter(l => l.stage === s);
+
+function gxMove(id, s) {
+  const l = GX.find(x => x.id === id); if (!l || l.stage === s) { gxMoving = null; gxMovingC = null; gxRender(); return; }
+  l.stage = s; gxMoving = null; gxMovingC = null; gxToast = l.name.split(' ')[0] + ' → ' + GX_STAGES[s].n;
+  gxRender(); setTimeout(() => { gxToast = ''; gxRender(); }, 1600);
+}
+function gxSheet(l) {
+  return '<div class="gx-sheet on"><h5>Move ' + l.name + ' to…</h5>' +
+    '<span onclick="gxMoving=null;gxMovingC=null;gxRender()" style="position:absolute;right:14px;top:12px;cursor:pointer;color:#64748b">✕</span>' + GX_STAGES.map((s, i) => '<button class="gx-sopt ' + (l.stage === i ? 'cur' : '') + '" style="--c:' + s.c + '" onclick="gxMove(' + l.id + ',' + i + ')"><i></i>' + s.n + '</button>').join('') + '</div>';
+}
+function gxPhonePipe() {
+  const s = GX_STAGES[gxStage], ls = gxAt(gxStage), tot = ls.reduce((a, l) => a + l.val, 0);
+  const cards = ls.map(l => '<div class="gx-lead"><div class="gx-lt">' + l.name + ' – ' + l.job + '<span>' + gxFmt(l.val) + '</span></div>' +
+    '<div class="gx-kv">Business Name<b>' + l.name + '\'s Company</b></div><div class="gx-kv">Source<b>' + l.src + '</b></div>' +
+    '<div class="gx-act"><span>📞</span><span>💬</span><span>🏷️</span><span>📋</span><button class="gx-mv" onclick="gxMoving=' + l.id + ';gxRender()">⇄</button></div></div>').join('') || '<div class="gx-empty">No leads in this stage</div>';
+  const mv = GX.find(l => l.id === gxMoving);
+  return '<div class="gx-sb"><span>1:42</span><span>▂▄▆ ▮</span></div><div class="gx-scr">' +
+    '<div class="gx-h1">←&nbsp;Opportunities</div><div class="gx-search">🔍 Search Opportunities</div>' +
+    '<div class="gx-chips"><span class="gx-chip">Sales Pipeline ▾</span><span class="gx-chip">Filters 1 ▾</span><span class="gx-chip">Date Added</span></div>' +
+    '<div class="gx-col" style="--c:' + s.c + '"><div class="gx-colh"><b>' + s.n + '</b><span><button class="gx-arr" onclick="gxStage=(gxStage+4)%5;gxRender()">‹</button> <button class="gx-arr" onclick="gxStage=(gxStage+1)%5;gxRender()">›</button></span></div>' +
+    '<div class="gx-sum"><span>' + ls.length + (ls.length === 1 ? ' Opportunity' : ' Opportunities') + '</span><span>' + gxFmt(tot) + '</span></div>' + cards + '</div><div style="height:50px"></div></div>' +
+    '<div class="gx-fab">+</div>' + (mv ? gxSheet(mv) : '') + '<div class="gx-toast ' + (gxToast ? 'on' : '') + '">' + gxToast + '</div><div class="gx-hi"><i></i></div>';
+}
+let gxChat = null;
+function gxPhoneConv() {
+  let body;
+  if (gxChat) {
+    const l = GX.find(x => x.id === gxChat), s = GX_STAGES[l.stage];
+    body = '<div class="gx-thh"><span onclick="gxChat=null;gxRender()" style="cursor:pointer;font-size:15px">←</span><div class="gx-av" style="width:28px;height:28px">' + gxIn(l.name) + '</div><b style="font-size:12px">' + l.name + '</b>' +
+      '<button class="gx-stg" onclick="gxMovingC=' + l.id + ';gxRender()">' + s.n + ' ▾</button></div>' +
+      '<div class="gx-scr"><div class="gx-msgs">' + l.msgs.map(m => '<div class="gx-m ' + m.f + '">' + m.t + '</div>').join('') + '</div></div>' +
+      '<div class="gx-inp"><div>Type a message…</div><button>➤</button></div>' + (gxMovingC === l.id ? gxSheet(l) : '');
+  } else {
+    body = '<div class="gx-scr"><div class="gx-h1" style="padding-top:10px"><div>Team Inbox ▾<small>Conversations</small></div></div><div class="gx-search">🔍 Search conversations</div>' +
+      '<div class="gx-chips"><span class="gx-chip g">Filter</span><span class="gx-chip g">Sort</span><span class="gx-chip g">Recent</span><span class="gx-chip on">Unread</span></div>' +
+      GX.slice().sort((a, b) => b.unread - a.unread).map(l => '<div class="gx-conv" onclick="gxChat=' + l.id + ';' + 'GX.find(x=>x.id==' + l.id + ').unread=0;gxRender()"><div class="gx-av">' + gxIn(l.name) + '</div><div class="gx-cb"><div class="gx-cn">' + l.name + '<span>' + l.time + '</span></div><div class="gx-cm">' + l.msgs[l.msgs.length - 1].t + '</div><div class="gx-ca"><span>' + GX_STAGES[l.stage].n + '</span>' + (l.unread ? '<div class="gx-un">' + l.unread + '</div>' : '') + '</div></div></div>').join('') +
+      '<div style="height:20px"></div></div>';
+  }
+  return '<div class="gx-sb"><span>1:43</span><span>▂▄▆ ▮</span></div>' + body +
+    (gxChat ? '' : '<div class="gx-nav"><div><b>⌂</b>Home</div><div class="on"><b>💬</b>Conversati…</div><div><b>🔍</b>Search</div><div><b>📅</b>Calendar</div><div><b>⋯</b>Apps</div></div>') +
+    '<div class="gx-toast ' + (gxToast ? 'on' : '') + '">' + gxToast + '</div><div class="gx-hi"><i></i></div>';
+}
+function gxDesk() {
+  const cols = GX_STAGES.map((s, i) => {
+    const ls = gxAt(i), tot = ls.reduce((a, l) => a + l.val, 0);
+    return '<div class="gx-dc" style="--c:' + s.c + '" ondragover="event.preventDefault();this.classList.add(\'over\')" ondragleave="this.classList.remove(\'over\')" ondrop="gxDrop(event,' + i + ')"><h4>' + s.n + '</h4><div class="gx-sum"><span>' + ls.length + (ls.length === 1 ? ' Opportunity' : ' Opportunities') + '</span><span>' + gxFmt(tot) + '</span></div>' +
+      ls.map(l => '<div class="gx-dl" draggable="true" ondragstart="event.dataTransfer.setData(\'text/plain\',' + l.id + ');this.classList.add(\'drag\')" ondragend="this.classList.remove(\'drag\')"><div class="gx-lt">' + l.name + ' – ' + l.job + '</div><div class="gx-kv">Business Name<b>' + l.name + "'s Co.</b></div><div class=\"gx-kv\">Source<b>" + l.src + '</b></div><div class="gx-kv"><b>' + gxFmt(l.val) + '</b><span>💬 ☎</span></div></div>').join('') + '</div>';
+  }).join('');
+  return '<div class="gx-side"><div class="lg">T</div><span>⌂</span><span>💬</span><span class="on">▤</span><span>📅</span><span>⚙</span></div><div class="gx-main"><div class="gx-top"><h3>Opportunities</h3><div class="gx-tb"><span class="on">Pipelines</span><span>Bulk Actions</span><span>Pipeline Settings</span></div></div>' +
+    '<div class="gx-bar"><span class="gx-chip">Sales Pipeline ▾</span><span class="gx-chip g">Filters</span><span class="gx-chip g">Sort: Date Added</span><div class="gx-search">🔍 Search Opportunities</div></div><div class="gx-board">' + cols + '</div></div>';
+}
+function gxDrop(e, s) { e.preventDefault(); gxMove(parseInt(e.dataTransfer.getData('text/plain'), 10), s); }
+function gxRender() {
+  const a = document.getElementById('gx-ph-pipe'), b = document.getElementById('gx-ph-conv'), c = document.getElementById('gx-desk');
+  if (!a) return;
+  const sc = a.querySelector('.gx-scr'), top = sc ? sc.scrollTop : 0;
+  a.innerHTML = gxPhonePipe(); b.innerHTML = gxPhoneConv(); c.innerHTML = gxDesk();
+  const sc2 = a.querySelector('.gx-scr'); if (sc2) sc2.scrollTop = top;
+}
+function gxTab(t) {
+  document.getElementById('gx-p-phone').classList.toggle('on', t === 'phone');
+  document.getElementById('gx-p-desk').classList.toggle('on', t === 'desk');
+  document.getElementById('gx-t-phone').classList.toggle('on', t === 'phone');
+  document.getElementById('gx-t-desk').classList.toggle('on', t === 'desk');
+}
+function openPipeline() { gxMoving = null; gxMovingC = null; gxChat = null; gxTab('phone'); gxRender(); showModal('pipeline'); }
 
 function showModal(type) {
   document.getElementById('modal-' + type).classList.add('active');
@@ -1174,6 +1284,7 @@ function closeModal(type) {
 // Close modals on Escape
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
+    if (document.getElementById('modal-embed').classList.contains('active')) { closeEmbed(); return; }
     document.querySelectorAll('.modal-overlay.active').forEach(m => m.classList.remove('active'));
     if (document.getElementById('slide').style.display === 'flex') goHome();
   }

@@ -738,24 +738,19 @@
         <span class="sec-chev">+</span>
       </button>
       <div class="sec-body"><div class="sec-inner">
-        <a class="step c1" href="#" onclick="showSlide('qualify');return false">
+        <a class="step c1" href="#" onclick="openGate('g1');return false">
           <span class="step-n">1</span>
-          <span class="step-txt"><span class="step-t">Qualifying Form</span><span class="step-d">How we filter out time-wasters</span></span>
+          <span class="step-txt"><span class="step-t">Gate 1 - The Form</span><span class="step-d">Filters out wrong area, no budget, just browsing</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c2" href="#" onclick="showModal('landing');return false">
+        <a class="step c2" href="#" onclick="openGate('g2');return false">
           <span class="step-n">2</span>
-          <span class="step-txt"><span class="step-t">Landing Page</span><span class="step-d">Live client landing pages</span></span>
+          <span class="step-txt"><span class="step-t">Gate 2 - The Landing Page</span><span class="step-d">Filters out price shoppers and wrong jobs</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c3" href="#" onclick="openLink('https://api.leadconnectorhq.com/widget/bookings/checkin/tp');return false">
+        <a class="step c3" href="#" onclick="openGate('g3');return false">
           <span class="step-n">3</span>
-          <span class="step-txt"><span class="step-t">Calendar Booking</span><span class="step-d">Booking calendar example</span></span>
-          <span class="step-arrow">→</span>
-        </a>
-        <a class="step c4" href="#" onclick="showModal('estimator');return false">
-          <span class="step-n">4</span>
-          <span class="step-txt"><span class="step-t">Bonus Estimating Tool</span><span class="step-d">Interactive estimators that pre-qualify budget</span></span>
+          <span class="step-txt"><span class="step-t">Gate 3 - The Booking</span><span class="step-d">Only serious buyers lock in a time</span></span>
           <span class="step-arrow">→</span>
         </a>
       </div></div>
@@ -823,6 +818,13 @@
   </div>
 </div>
 
+<!-- 3-Gate Modal -->
+<div class="modal-overlay" id="modal-gate" onclick="closeGate()">
+  <button class="modal-close" onclick="closeGate()" style="position:fixed;top:10px;right:14px;z-index:3">×</button>
+  <div id="gate-wrap" onclick="event.stopPropagation()" style="position:relative;overflow:hidden;border-radius:12px;background:#0a1220">
+    <iframe id="gate-frame" src="about:blank" style="width:1920px;height:1080px;border:none;background:#0a1220;transform-origin:0 0;position:absolute;top:0;left:0"></iframe>
+  </div>
+</div>
 <!-- Content Menu Modal -->
 <div class="modal-overlay" id="modal-contentmenu" onclick="closeModal('contentmenu')">
   <div class="modal-box" onclick="event.stopPropagation()">
@@ -1139,6 +1141,26 @@ function toggleSec(key) {
   const open = el.classList.contains('open');
   document.querySelectorAll('.sec.open').forEach(e => e.classList.remove('open'));
   if (!open) el.classList.add('open');
+}
+
+function fitGate() {
+  const k = Math.min((window.innerWidth - 24) / 1920, (window.innerHeight - 60) / 1080);
+  const w = document.getElementById('gate-wrap');
+  w.style.width = (1920 * k) + 'px';
+  w.style.height = (1080 * k) + 'px';
+  document.getElementById('gate-frame').style.transform = 'scale(' + k + ')';
+}
+window.addEventListener('resize', fitGate);
+
+function openGate(g) {
+  fitGate();
+  document.getElementById('gate-frame').src = 'examples/3-gate-method.html#' + g;
+  showModal('gate');
+}
+
+function closeGate() {
+  closeModal('gate');
+  document.getElementById('gate-frame').src = 'about:blank';
 }
 
 function showModal(type) {

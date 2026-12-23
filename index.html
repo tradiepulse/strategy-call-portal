@@ -719,9 +719,9 @@
           <span class="step-txt"><span class="step-t">Brand</span><span class="step-d">Company profile and brand kit - real client examples</span></span>
           <span class="step-arrow">→</span>
         </a>
-        <a class="step c2" href="#" onclick="showSlide('content');return false">
+        <a class="step c2" href="#" onclick="showModal('contentmenu');return false">
           <span class="step-n">2</span>
-          <span class="step-txt"><span class="step-t">Content</span><span class="step-d">The shoot that powers your ads and profiles</span></span>
+          <span class="step-txt"><span class="step-t">Content</span><span class="step-d">The shoot, plus the ads built from it</span></span>
           <span class="step-arrow">→</span>
         </a>
         <a class="step c3" href="#" onclick="openLink('https://approvals.tradiepulse.org/sales/targeting-map.html');return false">
@@ -823,6 +823,31 @@
   </div>
 </div>
 
+<!-- Content Menu Modal -->
+<div class="modal-overlay" id="modal-contentmenu" onclick="closeModal('contentmenu')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('contentmenu')">×</button>
+    <div class="modal-eyebrow">Content</div>
+    <div class="modal-title">SHOOT + ADS</div>
+    <div class="modal-sub">The content we capture, and the ads we build from it.</div>
+    <div class="modal-links">
+      <a class="modal-link-btn" href="#" onclick="showSlide('content');return false">
+        <div class="modal-link-text">
+          <div class="modal-link-name">Content Shoot</div>
+          <div class="modal-link-desc">What we capture on the day and how it gets used</div>
+        </div>
+        <div class="modal-link-arrow">→</div>
+      </a>
+      <a class="modal-link-btn" href="#" onclick="showSlide('adideas');return false">
+        <div class="modal-link-text">
+          <div class="modal-link-name">Ad Creatives</div>
+          <div class="modal-link-desc">Ad styles, formats and real client examples</div>
+        </div>
+        <div class="modal-link-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</div>
 <!-- Lead Pipeline Modal -->
 <div class="modal-overlay" id="modal-pipeline" onclick="closeModal('pipeline')">
   <div class="modal-box" onclick="event.stopPropagation()" style="max-width:1000px;width:96vw;max-height:92vh;overflow-y:auto">

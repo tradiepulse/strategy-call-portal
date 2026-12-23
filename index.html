@@ -1184,108 +1184,28 @@ function showSlide(key) {
   // Content - system slide gets special treatment
   if (s.isSystem) {
     document.getElementById('slideContent').innerHTML = `
-      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:16px;align-items:start">
-
-        <!-- RENT IT -->
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:14px;align-items:start">
         <div style="background:rgba(22,163,74,0.06);border:2px solid var(--green);border-radius:12px;padding:20px;position:relative;overflow:hidden">
           <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--green)"></div>
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:3px;color:var(--green-light);line-height:1;margin-bottom:6px">RENT IT</div>
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--text);line-height:1;margin-bottom:2px"><span style="font-size:20px;color:var(--green-light)">$</span>2,000<span style="font-size:18px;color:var(--muted)"> /month</span></div>
-          <div style="font-size:10px;color:var(--muted);margin-bottom:12px">Ongoing Meta ads management · <span style="color:#e5e7eb">+ $197/month CRM, paid to LeadConnector — first month free</span></div>
-
-          <div class="sys-gbox" style="background:rgba(22,163,74,0.1);border:2px solid var(--green);border-radius:10px;padding:14px 16px;margin-bottom:12px">
-            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
-              <span style="font-size:18px;line-height:1">✅</span>
-              <span style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#4ade80">30-Day Money-Back Guarantee</span>
-            </div>
-            <div style="font-size:11px;color:#bbf7d0;line-height:1.5;margin-bottom:4px"><strong>Money back if you don't get a qualified enquiry.</strong></div>
-            <div style="font-size:11px;color:#86efac;line-height:1.5"><strong>Renews every month</strong> you're on Rent - a fresh 30-day guarantee each billing cycle.</div>
-          </div>
-
-          <details class="sys-acc"><summary><span></span>📦WHAT'S INCLUDED<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px">
-            <div style="font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);">Ads</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Ads managed and optimised</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Audience testing</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Lead form built and updated</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Account fixed if payment drops</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Creative editing and design</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>New creatives every fortnight</div>
-            <div style="font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);margin-top:6px;padding-top:6px;border-top:1px solid rgba(22,163,74,0.2)">CRM &amp; Follow-Up</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>CRM connected and maintained</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Automations kept running</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Landing page maintained</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>New automations or CRM builds</div>
-            <div style="font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);margin-top:6px;padding-top:6px;border-top:1px solid rgba(22,163,74,0.2)">Support</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Email support</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Book a support call when needed</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Dedicated account manager</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Fortnightly check-in calls</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Monthly results report</div>
-            <div style="font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);margin-top:6px;padding-top:6px;border-top:1px solid rgba(22,163,74,0.2)">Content &amp; Social</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#6b7280;font-size:12px"><span style="color:#f59e0b;flex-shrink:0">+</span>Content shoot — optional paid add-on</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#6b7280;font-size:12px"><span style="color:#6b7280;flex-shrink:0">✗</span>Social media managed for you</div>
-          </div></details>
-          <div style="height:12px"></div>
-          <button class="onb-btn" onclick="openLink('https://tradiepulse.com.au/order-page-meta-ads-mgt')">Book Your Onboarding</button>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:3px;color:var(--green-light);line-height:1;margin-bottom:6px">SET UP</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--text);line-height:1;margin-bottom:2px"><span style="font-size:22px;color:var(--green-light)">$</span>4,000<span style="font-size:18px;color:var(--muted)"> one-off</span></div>
+          <div style="font-size:11px;color:var(--muted);margin-bottom:12px">Everything built for you · live in 10 days</div>
+          <details class="sys-acc"><summary><span></span>1. BRAND AND PROFILES<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px"><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Instagram and Facebook bio — locations, review count, core services</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>4 pinned Instagram videos — brand intro, showcase, testimonial, team shot</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>One-page website — contact button, intro, portfolio, testimonial videos, FAQs</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Google Business Profile set up</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Company profile brochure — handed to clients and sent in the Pre-Heat Sequence</div></div></details><details class="sys-acc"><summary><span></span>2. CONTENT SHOOT (HALF DAY)<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px"><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>4 videos — brand intro, service call-out, pain point, showcase</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>10 photos — founder headshot, team, tools, action shots, logos</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Australia-wide, no travel limits</div></div></details><details class="sys-acc"><summary><span></span>3. CRM AND AUTOMATIONS<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px"><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Sales pipeline connected to Meta, website and other ads</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Calendar connected + business phone number</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>SMS and email automations — new lead, Pre-Heat Sequence, quote follow-up, appointment reminders and follow-ups</div></div></details><details class="sys-acc"><summary><span></span>4. SALES PROCESS (GOLDEN NUGGET)<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px"><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>The exact steps from enquiry to deposit, built into the CRM</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Speed to lead, booking the call, discovery, site visit, quote walkthrough, follow-up</div></div></details><details class="sys-acc"><summary><span></span>5. 3-MONTH STRATEGY PLAN<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px"><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Goal set first — revenue, reputation or booked out</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Cost per appointment goal and revenue target</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Scripting and editing plan</div></div></details>
         </div>
-
-        <!-- OWN IT -->
-        <div style="background:rgba(168,85,247,0.04);border:1px solid rgba(168,85,247,0.35);border-radius:12px;padding:20px;position:relative;overflow:hidden">
-          <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#16a34a,#a855f7)"></div>
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:3px;color:#c084fc;line-height:1;margin-bottom:6px">OWN IT</div>
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--text);line-height:1;margin-bottom:2px"><span style="font-size:20px;color:#c084fc">$</span>8,195</div>
-          <div style="font-size:10px;color:var(--muted);margin-bottom:12px">Inc. GST — One-Time Payment</div>
-
-          <div class="sys-gbox" style="background:rgba(168,85,247,0.08);border:2px solid rgba(168,85,247,0.5);border-radius:10px;padding:14px 16px;margin-bottom:12px">
-            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
-              <span style="font-size:18px;line-height:1">✅</span>
-              <span style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#d8b4fe">30-Day Money-Back Guarantee</span>
-            </div>
-            <div style="font-size:11px;color:#e9d5ff;line-height:1.5;margin-bottom:4px"><strong>Money back if you don't get a qualified enquiry.</strong></div>
-            <div style="font-size:11px;color:#c4b5fd;line-height:1.5">Applies <strong>once</strong>, for 30 days from the day you go live. On Rent it renews every month.</div>
-          </div>
-
-          <details class="sys-acc"><summary><span></span>📦DELIVERABLES<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px">
-            <div style="font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#a78bfa;">Pillar 1 — Attracting</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Targeting — fully handled</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Meta campaign — 4 creatives at launch (2 video + 2 static)</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Ad copy + editing — all handled</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Professional content shoot — months 2–3, once you are live</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span><span><strong>4 further creatives</strong> (2 video + 2 static) — built from your shoot footage. These follow the shoot; they are not delivered at launch.</span></div>
-            <div style="font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#a78bfa;margin-top:6px;padding-top:6px;border-top:1px solid rgba(168,85,247,0.2)">Pillar 2 — Qualifying</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Qualifying form</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Custom landing page</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Calendars connected + synced</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Bonus: quote estimator</div>
-            <div style="font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#a78bfa;margin-top:6px;padding-top:6px;border-top:1px solid rgba(168,85,247,0.2)">Pillar 3 — Converting</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Full CRM build + extra customisation — pipeline, automations &amp; phone number</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Company profile</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Brand kit</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Skool access from day 1 + 6 months of coaching</div>
-          </div></details>
-          <details class="sys-acc"><summary><span></span>🛡️SUPPORT<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px">
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>6 months of coaching — Skool opens day 1</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>1-on-1 onboarding call</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Daily group calls</div>
-          </div></details>
-          <details class="sys-acc"><summary><span></span>🔑WHAT YOU OWN<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px">
-            <div style="font-size:12px;color:#9ca3af;line-height:1.5;margin-bottom:4px">Once the $8,195 is paid, every asset below is <strong style="color:#e9d5ff">yours to keep, permanently</strong> — no lock-in, no licence fee, no clawback if you leave.</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Meta ad account + all 8 creatives (4 launch + 4 post-shoot), raw files included</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>All content shoot footage and photography</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Landing page, qualifying form + quote estimator</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>CRM build — pipeline, automations and phone number</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Company profile + brand kit, source files included</div>
-            <div style="display:flex;gap:8px;align-items:flex-start;color:#e9d5ff;font-size:12px"><span style="color:#c084fc;flex-shrink:0">✓</span>Every lead and contact record in the database</div>
-          </div></details>
-          <details class="sys-acc"><summary><span></span>⏱️TIMELINE + BONUS<span class="acc-arrow">›</span></summary><div class="acc-body" style="">
-            <div style="font-size:12px;color:#9ca3af;line-height:1.5;margin-bottom:8px">3–7 business days from onboarding to ads live.</div>
-            <div style="display:flex;gap:8px;align-items:center"><span style="background:var(--green);color:#fff;font-size:8px;font-weight:700;padding:2px 7px;border-radius:4px;flex-shrink:0">FREE</span><span style="font-size:12px;color:#e9d5ff">First month of CRM — $197 value</span></div>
-          </div></details>
-          <div style="height:12px"></div>
-          <button class="onb-btn own" onclick="openLink('https://api.leadconnectorhq.com/widget/bookings/checkin/tp')">Book Your Onboarding</button>
+        <div style="background:rgba(22,163,74,0.06);border:2px solid var(--green);border-radius:12px;padding:20px;position:relative;overflow:hidden">
+          <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--green)"></div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:3px;color:var(--green-light);line-height:1;margin-bottom:6px">MANAGEMENT</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--text);line-height:1;margin-bottom:2px"><span style="font-size:22px;color:var(--green-light)">$</span>2,000<span style="font-size:18px;color:var(--muted)"> /month</span></div>
+          <div style="font-size:11px;color:var(--muted);margin-bottom:12px">Meta campaign run for you · no minimum term</div>
+          <details class="sys-acc"><summary><span></span>WHAT'S INCLUDED<span class="acc-arrow">›</span></summary><div class="acc-body" style="display:flex;flex-direction:column;gap:7px"><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Meta lead campaign built and managed — targeting, qualifying form, content, ad copy</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Weekly report — CPL, CPA and spend against goals</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Daily ad account monitoring — billing, blocks, technical issues</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>New ads every fortnight</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Budget optimising, new ad sets and campaigns when needed</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Promotional events 4 times a year</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Ongoing automation and support</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Marketing group chat — 10-minute response time in business hours</div><div style="display:flex;gap:8px;align-items:flex-start;color:#e5e7eb;font-size:12px"><span style="color:var(--green-light);flex-shrink:0">✓</span>Strategy planning video call every quarter</div></div></details>
         </div>
-
       </div>
+      <div class="sys-gbox" style="background:rgba(22,163,74,0.1);border:2px solid var(--green);border-radius:10px;padding:16px 20px;margin-bottom:14px;min-height:0">
+        <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#4ade80;margin-bottom:6px">✅ $100,000 Revenue Guarantee</div>
+        <div style="font-size:12px;color:#bbf7d0;line-height:1.6">Lock in $100,000 in revenue through our marketing within 90 days. If you haven't, we keep working with you until you do, and the $2,000/month management fee stops from day 90.</div>
+        <div style="font-size:11px;color:#86efac;line-height:1.6;margin-top:6px">To qualify: follow the Golden Nugget sales process, and spend a minimum of $1,500/month on ads (paid by you to Meta).</div>
+      </div>
+      <button class="onb-btn" onclick="openLink('https://api.leadconnectorhq.com/widget/bookings/checkin/tp')">Book Your Onboarding</button>
     `;
   } else {
     const pointsHTML = s.points.map(p => `
